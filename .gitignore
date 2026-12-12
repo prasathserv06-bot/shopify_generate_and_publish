@@ -1,0 +1,27 @@
+# Generated build artifacts (hosted via GitHub Releases, not committed to Git)
+build/
+*.pdf
+*.png
+*.jpg
+
+# Environment & local secrets
+.env
+.env.local
+.env.*.local
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
